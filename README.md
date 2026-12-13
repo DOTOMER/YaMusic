@@ -1,4 +1,4 @@
-# YaMusic Island v1.0
+# YaMusic Island
 
 **Автор модификаций YaMusic Island** — [Dotomer](https://github.com/Dotomer)
 
