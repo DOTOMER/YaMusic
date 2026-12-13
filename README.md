@@ -1,4 +1,4 @@
-# YaMusic Island
+# YaMusic Island (Мод на Яндекс Музыка)
 
 **Автор модификаций YaMusic Island** — [Dotomer](https://github.com/Dotomer)
 
