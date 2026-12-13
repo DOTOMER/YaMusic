@@ -1,6 +1,6 @@
 # YaMusic Island (Мод на Яндекс Музыка)
 
-**Автор модификаций YaMusic Island** — [Dotomer](https://github.com/Dotomer)
+**Автор модификаций YaMusic Island** — [Dotomer](https://github.com/Dotomer) · [Telegram @YaMusic0](https://t.me/YaMusic0)
 
 В YaMusic Island есть стеклянное меню Island, выбор языка, эффекты плеера, настройки темы и визуализация музыки.
 
