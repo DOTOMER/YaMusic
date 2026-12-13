@@ -4,9 +4,9 @@
 
 В YaMusic Island есть стеклянное меню Island, выбор языка, эффекты плеера, настройки темы и визуализация музыки.
 
-| Главная · Моя волна | Плеер · Визуализация музыки |
+| Главная · Зимнее сияние | Плеер · Лавандовая спираль |
 | :---: | :---: |
-| [![«Моя волна» на фоне зимней улицы](docs/screenshots/readme/winter.jpg)](docs/screenshots/readme/winter.jpg) | [![Волны в такт музыке на чёрно-белом ночном фоне](docs/screenshots/readme/night.jpg)](docs/screenshots/readme/night.jpg) |
+| [![«Моя волна» на фоне зимней улицы](docs/screenshots/readme/winter-glow.jpg)](docs/screenshots/readme/winter-glow.jpg) | [![Лавандовая спираль в такт музыке на ночном фоне](docs/screenshots/readme/lavender-helix.jpg)](docs/screenshots/readme/lavender-helix.jpg) |
 
 Этот репозиторий содержит исходники изменений и инструменты сборки. Клиент, ресурсы сервиса, Electron, FFmpeg, профили и установщики сюда не входят. Для сборки нужны собственные совместимые файлы. Номер версии сам по себе не гарантирует совместимость.
 
