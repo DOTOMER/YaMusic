@@ -6,7 +6,7 @@
 
 | Главная · Моя волна | Плеер · Визуализация музыки |
 | :---: | :---: |
-| [![Главная страница с «Моей волной»](docs/screenshots/v1.0/home.jpg)](docs/screenshots/v1.0/home.jpg) | [![Волны в такт музыке на закатном фоне](docs/screenshots/v1.0/sunset.jpg)](docs/screenshots/v1.0/sunset.jpg) |
+| [![«Моя волна» на фоне зимней улицы](docs/screenshots/readme/winter.jpg)](docs/screenshots/readme/winter.jpg) | [![Волны в такт музыке на чёрно-белом ночном фоне](docs/screenshots/readme/night.jpg)](docs/screenshots/readme/night.jpg) |
 
 Этот репозиторий содержит исходники изменений и инструменты сборки. Клиент, ресурсы сервиса, Electron, FFmpeg, профили и установщики сюда не входят. Для сборки нужны собственные совместимые файлы. Номер версии сам по себе не гарантирует совместимость.
 
