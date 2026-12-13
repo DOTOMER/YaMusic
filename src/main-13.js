@@ -1,0 +1,1 @@
+      if(options?.quickSave && !customDownloadPath){const configured=JSON.parse(fs.readFileSync(settingsFilePath,"utf8")).downloadFolderPath;saveFolder=configured&&configured!==defaultDownloadPath?configured:electron.app.getPath("downloads");}else if (customDownloadPath) {

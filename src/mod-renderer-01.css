@@ -1,0 +1,59 @@
+
+html body [data-wave-mod-panel] {
+  --background: #122335;
+  --card: rgb(203 231 255 / 9%);
+  --popover: #25364e;
+  --foreground: #f0f7ff;
+  --muted-foreground: #b7c8dc;
+  --border: rgb(211 235 255 / 24%);
+  --input: rgb(199 227 255 / 26%);
+  --primary: #d3ecff;
+  --primary-foreground: #16294a;
+  border-inline-end: 1px solid var(--border);
+  border-start-end-radius: 24px;
+  border-end-end-radius: 24px;
+  background:
+    radial-gradient(ellipse at 2% 5%, rgb(135 203 222 / 33%), transparent 57%),
+    radial-gradient(ellipse at 100% 89%, rgb(171 124 220 / 22%), transparent 62%),
+    rgb(16 28 44 / var(--wave-pane-opacity, .76));
+  backdrop-filter: blur(26px) saturate(155%);
+  box-shadow: inset -1px 0 0 rgb(241 250 255 / 19%), 12px 0 40px rgb(3 12 28 / 30%);
+  color: var(--foreground);
+}
+
+[data-wave-mod-panel] #header { background: transparent !important; }
+[data-wave-mod-panel] [data-accordion] { border-radius: 16px; }
+
+[data-wave-mod-panel] .wave-mod-options {
+  display: grid;
+  gap: 12px;
+  padding-block-end: 12px;
+}
+
+[data-wave-mod-panel] .wave-mod-field {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  gap: 8px;
+  align-items: center;
+  font-size: .85rem;
+}
+
+[data-wave-mod-panel] .wave-mod-field select,
+[data-wave-mod-panel] .wave-mod-reset {
+  min-width: 0;
+  min-height: 34px;
+  padding: 5px 10px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: linear-gradient(160deg, rgb(232 246 255 / 20%), rgb(204 228 255 / 6%));
+  color: var(--foreground);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 15%);
+  font: inherit;
+}
+
+[data-wave-mod-panel] .wave-mod-field option { background: #202f46; color: #f0f7ff; }
+[data-wave-mod-panel] .wave-mod-field :is(select, input):focus-visible,
+[data-wave-mod-panel] .wave-mod-reset:focus-visible { outline: 2px solid #9ed5ff; outline-offset: 2px; }
+[data-wave-mod-panel] .wave-mod-range { grid-template-columns: 1fr; }
+[data-wave-mod-panel] .wave-mod-range output { margin-inline-start: .4em; color: #a7d8ff; }
+[data-wave-mod-panel] .wave-mod-range input { width: 100%; accent-color: #9ed5ff; }

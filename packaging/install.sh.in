@@ -1,0 +1,85 @@
+#!/bin/sh
+set -eu
+umask 022
+title="YaMusic v1.0"
+gui=no
+if [ "${1:-}" != --silent ] && [ ! -t 0 ] && [ -n "${DISPLAY:-}${WAYLAND_DISPLAY:-}" ] && command -v zenity >/dev/null 2>&1; then gui=yes; fi
+message(){
+ printf '%s\n' "$1"
+ if [ "$gui" = yes ]; then zenity --info --no-markup --title="$title" --text="$1" || true; fi
+}
+fail(){ message "$1"; exit 1; }
+[ "$(uname -m)" = x86_64 ] || fail 'Требуется Linux x86-64.'
+[ "$(id -u)" != 0 ] || fail 'Запустите установщик от обычного пользователя без sudo.'
+base="$HOME/.local/opt"
+dest="$base/yamusic-standalone"
+menu="${XDG_DATA_HOME:-$HOME/.local/share}/applications"
+desktop=$(xdg-user-dir DESKTOP 2>/dev/null || true)
+case "$desktop" in ""|"$HOME"|"$HOME/") desktop="$HOME/Desktop";; esac
+case "$desktop" in /*) ;; *) desktop="$HOME/Desktop";; esac
+shortcut="$desktop/YaMusic.desktop"
+entry="$menu/yamusic-standalone.desktop"
+if [ "$gui" = yes ]; then
+ zenity --question --no-markup --title="$title" --text="Установить YaMusic в $dest и добавить ярлыки на рабочий стол и в меню приложений?" --ok-label="Установить" --cancel-label="Отмена" || exit 0
+fi
+printf '%s\n' "Установка $title…"
+for file in "$entry" "$shortcut"; do
+ if [ -e "$file" ] && ! grep -Fxq 'X-YaMusic-Standalone=true' "$file"; then fail "Уже существует другой ярлык $file. Установка отменена."; fi
+done
+mkdir -p "$base" "$desktop" "$menu"
+if [ -e "$dest" ] && [ ! -f "$dest/.yamusic-installed" ]; then fail "Папка $dest уже занята."; fi
+stage=$(mktemp -d "$base/.yamusic-install.XXXXXXXX")
+trap 'rm -rf -- "$stage"' EXIT
+trap 'exit 1' INT TERM
+line=$(awk '/^__YAMUSIC_ARCHIVE__$/{print NR+1;exit}' "$0")
+tail -n +"$line" "$0" >"$stage/app.tar.gz"
+echo "@SHA256@  $stage/app.tar.gz" | sha256sum -c --status || fail 'Архив повреждён.'
+tar -xzf "$stage/app.tar.gz" -C "$stage" || fail 'Не удалось распаковать архив.'
+app="$stage/YaMusic-Linux-x64"
+if command -v ldd >/dev/null 2>&1; then
+ missing=$(LD_LIBRARY_PATH="$app:$app/usr/lib" ldd "$app/yamusic" | awk '/not found/{print $1}')
+ [ -z "$missing" ] || fail "Установите недостающие библиотеки и повторите запуск: $missing"
+fi
+cat >"$stage/launcher" <<DESKTOP
+[Desktop Entry]
+Type=Application
+Name=YaMusic v1.0
+Comment=Музыкальный плеер
+Exec="$dest/YaMusic"
+Icon=$dest/yamusic.png
+Terminal=false
+StartupWMClass=YaMusic
+Categories=AudioVideo;Audio;Player;
+X-YaMusic-Standalone=true
+DESKTOP
+printf '%s\n' "$entry" "$shortcut" >"$app/.yamusic-installed"
+cat >"$app/Uninstall" <<'REMOVE'
+#!/bin/sh
+set -eu
+target="$HOME/.local/opt/yamusic-standalone"
+[ -f "$target/.yamusic-installed" ] || exit 1
+[ "$(cd "$(dirname "$0")" && pwd -P)" = "$(cd "$target" && pwd -P)" ] || exit 1
+while IFS= read -r item; do
+ case "$item" in */yamusic-standalone.desktop|*/YaMusic.desktop)
+ if grep -Fqx 'X-YaMusic-Standalone=true' "$item" 2>/dev/null; then rm -f -- "$item"; fi;; esac
+done <"$target/.yamusic-installed"
+rm -rf -- "$target"
+printf '%s\n' 'YaMusic удалён. Профиль и скачанные треки сохранены.'
+REMOVE
+chmod 755 "$app/Uninstall"
+if [ -d "$dest" ]; then mv "$dest" "$stage/previous"; fi
+if ! mv "$app" "$dest"; then
+ if [ -d "$stage/previous" ]; then mv "$stage/previous" "$dest"; fi
+ fail 'Не удалось установить YaMusic.'
+fi
+install -m 644 "$stage/launcher" "$entry"
+install -m 755 "$stage/launcher" "$shortcut"
+if [ "$gui" = yes ]; then
+ gio set "$shortcut" metadata::trusted true 2>/dev/null || true
+fi
+if command -v update-desktop-database >/dev/null 2>&1; then update-desktop-database "$menu" >/dev/null 2>&1 || true; fi
+message "YaMusic установлен. Откройте его в меню приложений или запустите $dest/YaMusic
+Ярлык: $shortcut
+Удаление: $dest/Uninstall"
+exit 0
+__YAMUSIC_ARCHIVE__

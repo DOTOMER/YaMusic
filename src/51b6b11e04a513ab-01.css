@@ -1,0 +1,16 @@
+
+html:root [class*="FullscreenPlayerDesktopContent_syncLyricsContent__"]::before,
+html:root [class*="FullscreenPlayerDesktopContent_syncLyricsContent__"]::after {
+  content: none;
+}
+
+html:root [class*="FullscreenPlayerDesktopContent_syncLyricsContent__"] {
+  --lyrics-edge-fade: min(4rem, 12%);
+  mask-image: linear-gradient(
+    to bottom,
+    transparent,
+    #000 var(--lyrics-edge-fade),
+    #000 calc(100% - var(--lyrics-edge-fade)),
+    transparent
+  );
+}

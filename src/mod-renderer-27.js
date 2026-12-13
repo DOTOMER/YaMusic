@@ -1,0 +1,1 @@
+                b.jsx("button",{type:"button",className:"ya-island-close","aria-label":"Закрыть меню YaMusic",onClick:()=>o(false),children:b.jsx("svg",{width:16,height:16,viewBox:"0 0 16 16","aria-hidden":true,children:b.jsx("path",{d:"M4 4L12 12M12 4L4 12",fill:"none",stroke:"currentColor",strokeWidth:1.8,strokeLinecap:"round"})})}),

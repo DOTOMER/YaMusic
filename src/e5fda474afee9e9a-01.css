@@ -1,0 +1,32 @@
+
+html:root .ReleaseNotesModal_root__RSw1p {
+  box-sizing: border-box;
+  background: linear-gradient(155deg, rgb(43 59 82 / 97%), rgb(14 24 40 / 98%)) !important;
+  border: 1px solid rgb(219 237 255 / 24%);
+  border-radius: 25px !important;
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 13%), 0 14px 34px rgb(3 10 22 / 40%);
+}
+
+html:root .ReleaseNotesModal_root__RSw1p :is(
+  .ReleaseNotesModal_date__s3_ux,
+  .ReleaseNotesModal_description__B_yLI,
+  .ReleaseNotesModal_paragraph___laDJ,
+  .ReleaseNotesModal_item___CYml
+) {
+  color: #c5d6e7;
+}
+
+html:root .ReleaseNotesModal_root__RSw1p .ReleaseNotesModal_note__S9E6z:not(:last-child) {
+  border-block-end-color: rgb(214 234 255 / 16%);
+}
+
+html:root .ReleaseNotesModal_root__RSw1p :is(button[aria-label="Закрыть"], button[aria-label="Close"], [class*="closeButton__"]) {
+  border-radius: 999px;
+  color: #f5faff;
+  background: rgb(160 199 235 / 13%);
+  box-shadow: inset 0 0 0 1px rgb(222 241 255 / 23%);
+}
+
+html:root .ReleaseNotesModal_root__RSw1p :is(button[aria-label="Закрыть"], button[aria-label="Close"], [class*="closeButton__"]):hover {
+  background: rgb(160 199 235 / 24%);
+}

@@ -1,0 +1,92 @@
+
+html:root .WelcomePage_root__JK3Pb {
+  box-sizing: border-box;
+  padding-inline: 24px;
+  background: radial-gradient(ellipse at 24% 18%, #2e465d, transparent 62%), linear-gradient(145deg, #121d2b, #202038);
+}
+
+html:root .WelcomePage_root__JK3Pb::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  margin: auto;
+  inline-size: min(34rem, calc(100% - 32px));
+  block-size: min(21rem, calc(100% - 44px));
+  border: 1px solid rgb(219 239 255 / 27%);
+  border-radius: 32px;
+  background: linear-gradient(150deg, rgb(195 224 254 / 15%), transparent 58%), rgb(16 28 46 / 81%);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 14%), 0 12px 28px rgb(4 12 27 / 32%);
+  pointer-events: none;
+}
+
+html:root .WelcomePage_root__JK3Pb .WelcomePage_image__7_fpW {
+  z-index: -2;
+  opacity: .14;
+  transition: none;
+}
+
+html:root .WelcomePage_root__JK3Pb .WelcomePage_secondBackground__55zFI {
+  opacity: 0;
+}
+
+html:root .WelcomePage_root__JK3Pb .WelcomePage_logo__oMU8g {
+  color: #cde9ff;
+}
+
+html:root .WelcomePage_root__JK3Pb :is(.WelcomePage_text__A4aXp, .WelcomePage_offerText__ZvXKN) {
+  color: #dceaf7;
+}
+
+html:root .WelcomePage_root__JK3Pb :is(.WelcomePage_loginButton__AJHcG, .WelcomePage_offerButton__MRs_g):not(:disabled) {
+  min-inline-size: 9rem;
+  color: #f5faff;
+  border-radius: 999px;
+  background: linear-gradient(150deg, rgb(223 241 255 / 32%), rgb(99 157 215 / 31%)) !important;
+  box-shadow: inset 0 0 0 1px rgb(226 244 255 / 40%), 0 4px 12px rgb(6 16 31 / 29%);
+}
+
+html:root .WelcomePage_root__JK3Pb :is(.WelcomePage_loginButton__AJHcG, .WelcomePage_offerButton__MRs_g):focus-visible {
+  outline: 2px solid #cce8ff;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html:root .WelcomePage_root__JK3Pb :is(.WelcomePage_loginButton__AJHcG, .WelcomePage_offerButton__MRs_g):not(:disabled):active {
+    scale: .98;
+  }
+}
+
+html:root .WelcomePage_root__JK3Pb > :is(h1, .WelcomePage_text__A4aXp, .WelcomePage_offerText__ZvXKN) {
+  max-inline-size: min(29rem, calc(100vw - 64px));
+}
+
+html:root .WelcomePage_root__JK3Pb > h1 {
+  font-size: clamp(1.7rem, 4vw, 2.5rem);
+  line-height: 1.14;
+}
+
+html:root .WelcomePage_root__JK3Pb::after {
+  content: "YaMusic";
+  position: absolute;
+  inset-block-end: clamp(12px, 4vh, 30px);
+  inset-inline: 0;
+  color: #b7cde3;
+  font-size: .875rem;
+  font-weight: 600;
+  letter-spacing: .075em;
+  text-align: center;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html:root .WelcomePage_root__JK3Pb :is(.WelcomePage_loginButton__AJHcG, .WelcomePage_offerButton__MRs_g):not(:disabled) {
+    transition: scale 230ms cubic-bezier(.22, 1.35, .37, 1), box-shadow 140ms ease-out;
+  }
+
+  html:root .WelcomePage_root__JK3Pb :is(.WelcomePage_loginButton__AJHcG, .WelcomePage_offerButton__MRs_g):not(:disabled):active {
+    scale: .97;
+    transition-duration: 85ms;
+    transition-timing-function: ease-out;
+  }
+}

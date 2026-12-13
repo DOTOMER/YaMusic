@@ -1,0 +1,14 @@
+.work/
+build/
+dist/
+__pycache__/
+*.pyc
+*.asar*
+*.zip
+*.exe
+*.run
+*.tar.*
+*.AppImage
+*.log
+.env*
+mod_settings.json

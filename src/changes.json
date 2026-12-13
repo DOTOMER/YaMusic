@@ -1,0 +1,1134 @@
+{
+  "app/404.html": {
+    "input": "62a1bae902dcd7918383f64582652a689b60858444897878dd11c774841c2491",
+    "output": "75f88881d9d4c7372b496ecdc5e764a8b3201aec6a73d5547ec3e3260ea44795",
+    "edits": []
+  },
+  "app/_next/static/chunks/1308-c7d4e37a284e5b39.js": {
+    "input": "444f22597435dfc8bff2d74c931f2f1a063457de856ad7eb3c079bd8d5bc4384",
+    "output": "b84f0b98fe95ff013dad5739898b290cec1f6e2d5bd9c4da47d98bf6d34a8165",
+    "edits": [
+      {
+        "start": 320596,
+        "end": 320596,
+        "source": "src/visualizer-01.js"
+      },
+      {
+        "start": 321596,
+        "end": 321656,
+        "text": "            t || e || a.connect(this.context.destination));if(a && !t && !e && this.yaMeter)a.connect(this.yaMeter.meter);\n"
+      },
+      {
+        "start": 322019,
+        "end": 322093,
+        "text": "            t || e || this.sourceNode.connect(this.context.destination));if(a && !t && !e && this.yaMeter)this.sourceNode.connect(this.yaMeter.meter);\n"
+      },
+      {
+        "start": 325289,
+        "end": 325323,
+        "text": "            this.connectNodes());try{yaAttachMeter(this)}catch{}\n"
+      },
+      {
+        "start": 616253,
+        "end": 616295,
+        "text": "            d() || a || h(e);\n"
+      }
+    ]
+  },
+  "app/_next/static/chunks/1365-480888726121d70b.js": {
+    "input": "4ebd15b5d617c650d6e942680b64157335765bda0557c24aca8dcb5066ec97dd",
+    "output": "88d3e336209b08c504b0e361d584fa075fa36670a9b8ccca6120d870e082f4c8",
+    "edits": [
+      {
+        "start": 98374,
+        "end": 98446,
+        "text": "                ? \"Удалить из офлайн-загрузок\"\n"
+      },
+      {
+        "start": 98552,
+        "end": 98617,
+        "text": "                  : \"Скачать в Яндекс Музыке\",\n"
+      },
+      {
+        "start": 107938,
+        "end": 107938,
+        "source": "src/track-actions-03.js"
+      },
+      {
+        "start": 109755,
+        "end": 109755,
+        "source": "src/track-actions-04.js"
+      }
+    ]
+  },
+  "app/_next/static/chunks/3143-a0a3813aa2e3ca59.js": {
+    "input": "6316c89426ff803a34ea60598040f82a1b90181894b98b7a54bacd5e12876c27",
+    "output": "5c9055e11037645ada8bf82458230a9942bc00eb091292a1e18b26efaadb83cd",
+    "edits": [
+      {
+        "start": 34548,
+        "end": 34644,
+        "text": "      l.d(a, { yaSkins: () => yaSkins, zf: () => s, rI: () => n, Th: () => T, KB: () => u, ls: () => o, Jy: () => v });\n"
+      },
+      {
+        "start": 36532,
+        "end": 36532,
+        "source": "src/cover-art.js"
+      }
+    ]
+  },
+  "app/_next/static/chunks/3773-3587a96290a36478.js": {
+    "input": "c60118f8466bc897c403c977a68761edc3b39fc3739c7feddb7e98b4c97d016d",
+    "output": "ab47e9e5642cf391a37745bde357995a57a82d46d21fb1f006d4b6f0d7dc694c",
+    "edits": [
+      {
+        "start": 28346,
+        "end": 28414,
+        "text": "            (!this.el?.classList.contains(\"SyncLyricsScroller_root__amiLm\") &&\n              (this.updateActiveIndex(), this.updateSlidesClasses())),\n"
+      },
+      {
+        "start": 152965,
+        "end": 152965,
+        "source": "src/3773-02.js"
+      },
+      {
+        "start": 154001,
+        "end": 154168,
+        "source": "src/3773-03.js"
+      }
+    ]
+  },
+  "app/_next/static/chunks/4125-7752416091c13212.js": {
+    "input": "a20233364cc72f25d572dd612203d517d9500cda3e3003050295c0dbd469e18d",
+    "output": "5e515dbfff2f14b73f4f4ef51bfd0bcb2a2fbd273990db2c70122e4436ade04e",
+    "edits": [
+      {
+        "start": 584865,
+        "end": 584865,
+        "source": "src/language.js"
+      },
+      {
+        "start": 587710,
+        "end": 587762,
+        "text": "          this.language = (0, a.k)(this.config, d); if(t && typeof document!==\"undefined\")yaLanguageIsland(this);\n"
+      },
+      {
+        "start": 707200,
+        "end": 707297,
+        "text": "        const explicitKey = \"yamusic.appearance.choice.v1\";\n        const store = (value) => e.set(eb.c.Theme, value, { expires: 180 });\n"
+      },
+      {
+        "start": 707363,
+        "end": 707478,
+        "source": "src/theme.js"
+      },
+      {
+        "start": 707492,
+        "end": 707524,
+        "text": "          setThemeToStorage: (0, e5.c)((value) => {\n            if(value !== sZ && !Object.values(sW.S).includes(value)) return;\n            try { localStorage.setItem(explicitKey, value); } catch {}\n            store(value);\n          }),\n"
+      }
+    ]
+  },
+  "app/_next/static/chunks/4540-41576eedc1d52d5c.js": {
+    "input": "aeb330763ca28a9054accf0111dd45f9cfa8206a28391f55852686f25f2345b7",
+    "output": "ae4979fd98296507cfe929a818187a12dd6d24237b18be9ee24fae537e834afd",
+    "edits": [
+      {
+        "start": 64569,
+        "end": 65742,
+        "text": "          Z = null,\n"
+      }
+    ]
+  },
+  "app/_next/static/chunks/4790-ab0aee97e111503e.js": {
+    "input": "095aa3ca4f421a82973e4d3cbc35659c4e601bf78e59c324ee2e8a55ee01c41a",
+    "output": "f5d8ca4dbda8065c3aa9f6f1056d0cb31ed7434a8830fb2396045987d5f44e9e",
+    "edits": [
+      {
+        "start": 49373,
+        "end": 49373,
+        "source": "src/4790-01.js"
+      },
+      {
+        "start": 50952,
+        "end": 50997,
+        "text": "                  e && s.state.setStatus(e); foldAtEnd(e);\n"
+      },
+      {
+        "start": 52254,
+        "end": 52337,
+        "text": "              (0, g.jsx)(\"div\", { onClick: x, ref: a, onEndedCapture: event => { if (event.target.tagName === \"VIDEO\" && event.target.ended) foldAtEnd(d.MT.ENDED); }, className: q().container }),\n"
+      },
+      {
+        "start": 84079,
+        "end": 84099,
+        "text": "      \"use strict\"; const yaTimeArt=()=>a(59672).yaSkins.useArt();\n"
+      },
+      {
+        "start": 87536,
+        "end": 87536,
+        "text": "          const yaArtwork=yaTimeArt();\n"
+      },
+      {
+        "start": 87883,
+        "end": 87945,
+        "text": "            'data-ya-track-art':yaArtwork?'on':undefined,\n            style: { \"--track-progress\": \"\".concat(K, \"%\"),\"--ya-track-image\":yaArtwork?'url(\"'+yaArtwork+'\")':undefined },\n"
+      },
+      {
+        "start": 92465,
+        "end": 92640,
+        "text": ""
+      },
+      {
+        "start": 95775,
+        "end": 95845,
+        "text": "              F && !$ && (0, i.jsx)(N.yaSkins.marker, { fallback: (0, i.jsx)(\"div\", { className: S().thumb }) }),\n"
+      },
+      {
+        "start": 159482,
+        "end": 159702,
+        "source": "src/4790-09.js"
+      },
+      {
+        "start": 159717,
+        "end": 159743,
+        "text": "            [r, o, d, m],\n"
+      },
+      {
+        "start": 160923,
+        "end": 160973,
+        "text": "                    onClickCapture: p(e.fromSec), role: \"button\", tabIndex: 0, onKeyDown: p(e.fromSec),\n"
+      },
+      {
+        "start": 176405,
+        "end": 176405,
+        "source": "src/4790-12.js"
+      },
+      {
+        "start": 232171,
+        "end": 232229,
+        "text": "                                      (0, s.jsx)(t6.ZI, { className: \"fullscreen-island\",\n"
+      },
+      {
+        "start": 348744,
+        "end": 348744,
+        "source": "src/4790-14.js"
+      },
+      {
+        "start": 348901,
+        "end": 348901,
+        "text": "          const signedIn=i.isAuthorized;\n          (0,p.useEffect)(()=>yaWelcome(signedIn),[signedIn]);\n"
+      }
+    ]
+  },
+  "app/_next/static/chunks/585-22fa815a91f2fd6d.js": {
+    "input": "52e198f49465d842e84be2b13f12a6f565d9237104940b79095963c735f53b6c",
+    "output": "d5d1585768d6900847a8832e71f53381f6ce37051b642adda7f44577b9c3d138",
+    "edits": [
+      {
+        "start": 95593,
+        "end": 95641,
+        "text": "        return (0, n.jsx)(x.TooltipWithTitle, {yaAge:true,\n"
+      },
+      {
+        "start": 113011,
+        "end": 113048,
+        "text": "                className: e.yaAge ? l().root+\" yaAgeIsland\" : l().root,\n"
+      },
+      {
+        "start": 418226,
+        "end": 418247,
+        "text": ""
+      },
+      {
+        "start": 418858,
+        "end": 419084,
+        "text": "          className: \"MainSuspenseLoader_root\",\n          role: \"status\",\n          \"aria-label\": \"Загрузка\",\n          children: (0, n.jsx)(\"div\", { className: i().icon, \"aria-hidden\": true }),\n"
+      }
+    ]
+  },
+  "app/_next/static/chunks/app/(product)/(app)/settings/page-b5bfc25d9555db64.js": {
+    "input": "1e7c5b037b9b8c0ea359a1ff0f992109bc7e3481b646f491a317572ccc735a7e",
+    "output": "22a17d309604ed6ac21f9f179fc20f3017c2b13d5021e5148c33081c71402bd0",
+    "edits": [
+      {
+        "start": 33775,
+        "end": 33873,
+        "text": "          const {settings,user,paywall}=(0,m.Pjs)();\n"
+      },
+      {
+        "start": 34264,
+        "end": 34564,
+        "text": "              (0,n.jsx)(u.m,{restrictionsClassName:p().thumbsContainer,children:(0,n.jsx)(d.yaSkins.gallery,{settings,user,paywall})}),\n"
+      }
+    ]
+  },
+  "app/_next/static/css/01e93bbf36ffbfbd.css": {
+    "input": "39dd25e9fb9b395d06b5a45ec1db6265b91883fcd04f1823add26952c6f778bc",
+    "output": "febd3da0caffc90a95195841fc261e88331c18d89de120f51a8b496283c177bd",
+    "edits": [
+      {
+        "start": 36348,
+        "end": 36348,
+        "source": "src/island-01.css"
+      }
+    ]
+  },
+  "app/_next/static/css/43887e78fb81bd1a.css": {
+    "input": "330678b42e16259b39dc4c44c26d858af65fbb25789888889cd4e47890e2edcf",
+    "output": "73db45a684e9a9308c1695f2eacfbaefd15223059801a54af05fa23d2e3cbf82",
+    "edits": [
+      {
+        "start": 16444,
+        "end": 16444,
+        "source": "src/43887e78fb81bd1a-01.css"
+      }
+    ]
+  },
+  "app/_next/static/css/445c8758d2d52129.css": {
+    "input": "6fa2b269785f7db501f0d7c54df110e98cc25104aff18250a2dcd3fa3e45c797",
+    "output": "348addd0593c53fb49fb25e50eb8e3e456398ca7ec19ffb3b8f4c34de7c645dc",
+    "edits": [
+      {
+        "start": 116951,
+        "end": 116951,
+        "source": "src/445c8758d2d52129-01.css"
+      }
+    ]
+  },
+  "app/_next/static/css/51b6b11e04a513ab.css": {
+    "input": "a0dc90f0efcb2f7bbef07d7304bb37379a4c96f4748ee887ac12d2fa82f62927",
+    "output": "180278eb2161d789b0acfef49327c685a6f0473057e0111b73b7e8780f7cbf69",
+    "edits": [
+      {
+        "start": 115914,
+        "end": 115914,
+        "source": "src/51b6b11e04a513ab-01.css"
+      }
+    ]
+  },
+  "app/_next/static/css/80ac89b89040b12c.css": {
+    "input": "cab5a6d0c362459742a90428b25a9f781ef48470cbeff1e8f58971bfb0a32c9a",
+    "output": "80f3c7018a6b934c36c968c2b6b2ddee40ae98d06ea6272871254ec7c9fc0689",
+    "edits": [
+      {
+        "start": 964,
+        "end": 1703,
+        "text": "  width: max(120dvh, clamp(100dvw, 1940px, 140dvw)) !important;\n  height: max(120dvh, clamp(100dvw, 1940px, 140dvw)) !important;\n  transition: width 350ms ease-out, height 350ms ease-out;\n"
+      },
+      {
+        "start": 3777,
+        "end": 3777,
+        "text": "@media (prefers-reduced-motion: reduce) {\n  .VibeAnimation_root__UKMJy canvas {\n    transition: none;\n  }\n}\n"
+      }
+    ]
+  },
+  "app/_next/static/css/822776167917f231.css": {
+    "input": "e81ab87f97828c88f65bbe904d8bef6c669bc2c6ae0749fe2bae7f2936f7943f",
+    "output": "36bc525ffd62b6686424a0e4457b0cf41090446d326d38eb43d40658bbc06367",
+    "edits": [
+      {
+        "start": 114876,
+        "end": 114876,
+        "source": "src/822776167917f231-01.css"
+      }
+    ]
+  },
+  "app/_next/static/css/affbaa317d9fa7cf.css": {
+    "input": "433dcabc6f5b27d66761cc2c694ac1c1c9025b96618488e5fdcf2c0984210e96",
+    "output": "2f48bdea3b1219aaded891347bdc9d1149d57d88792abe84a3fbef4194fd4e71",
+    "edits": [
+      {
+        "start": 1068,
+        "end": 1200,
+        "text": "  background-color: #fff;\n  color: #141d2a;\n"
+      }
+    ]
+  },
+  "app/_next/static/css/e5fda474afee9e9a.css": {
+    "input": "a5a97695588d93d863fef83016130b98c827d6c75fb7082f6cc33e380c9c8781",
+    "output": "b8b48666a087552740b12f7b9c67f10256ebea7dcc451a666f4899d32d141626",
+    "edits": [
+      {
+        "start": 5202,
+        "end": 5202,
+        "source": "src/e5fda474afee9e9a-01.css"
+      }
+    ]
+  },
+  "app/album.html": {
+    "input": "51897bd636607643968334e2c5bcc513e8669e4ed003a44155d77fdbae74e977",
+    "output": "81a938cc74ea83d9d4cdbb94471256ad2978a8590cabc9527485a5556fc4a62c",
+    "edits": []
+  },
+  "app/album/track.html": {
+    "input": "1d5833af44793bb0ea0ec2fd21876e0bec5b3ebc86cbf2f6f26194f3e598ee6e",
+    "output": "62258015fcbb028fb517de92b77455577fd738c4b00a70adc34bfd45f927050e",
+    "edits": []
+  },
+  "app/artist.html": {
+    "input": "204f82e2cbd9b651601cb4030bde8649e668b44b90619182af53e68f338eb6a2",
+    "output": "991f3c005eae32952ce26dfde05c2b87cf0c4735aeb189e95e291247aa7aadca",
+    "edits": []
+  },
+  "app/artist/albums.html": {
+    "input": "7ac53bf5d055f6e05200a7d03929c55a839b741e9ba9c5e82a346f1fd0b1d46b",
+    "output": "ce514f0970ca3ef95e1ed5b98bb2c83dba9d1dc12616b8ca7147c1d0744581a9",
+    "edits": []
+  },
+  "app/artist/compilations.html": {
+    "input": "52ca8132c9b63c17ae31185b01b13c5f07429c9cffd4e572ebef4ad4fefb842e",
+    "output": "e7254e006928c1d75fc9b2dfcc4a1c51cc3156d532af6a40f78ac81720b84519",
+    "edits": []
+  },
+  "app/artist/concerts.html": {
+    "input": "09fd8134292e92d54d564221a163abc885aa8f7c7100fbd43e8ce4cd6d4bfc70",
+    "output": "4b8fd8143f33777f0c276032eba0c422a5c08f3c796ba0206d22c5def1408d91",
+    "edits": []
+  },
+  "app/artist/discography.html": {
+    "input": "3a13ba6ed51d54d6db9ae2ffd12f88db9fe2abc02fe945b6c5ddfe6ae2d79bb9",
+    "output": "e7dcc9a0bdf537af2307db76e0de5f0dc4f3f13ec3c2717a77830cd988430bf2",
+    "edits": []
+  },
+  "app/artist/familiar.html": {
+    "input": "279c5d05689254dc0603af47c0bc550a3bb67c6c36e095e21f00193877de0012",
+    "output": "7657994a4a1b83af4eb4954325d192796498adb2b5e40c15a85eed69791ac7f4",
+    "edits": []
+  },
+  "app/artist/similar.html": {
+    "input": "28904287ae72805349f31b2eea4d14b546a8192165c319062a0d2f6ff929494d",
+    "output": "0da5d08df267638453062f3d35f3206765598a00ece2d5f97222ef16e9db5356",
+    "edits": []
+  },
+  "app/artist/tracks.html": {
+    "input": "b6239850a5b0c9ac73e09342218ec72a957bdc1fba2eb6bd60b24ee78d5742ae",
+    "output": "70c5f9f845c5691c99437f71cd3b0372dadf0b3350f44b8aa33fa5ebd3380f72",
+    "edits": []
+  },
+  "app/artist/videos.html": {
+    "input": "3c137576fe44cd82e99f0578f98ac305cbff4a26588878a4bb5c6d375d87cb1a",
+    "output": "78b5f92dc4360c567bac430157ca7cb0e6ccc78aed7489d6ce371eda9f99c64b",
+    "edits": []
+  },
+  "app/chart.html": {
+    "input": "e2c2b33659d30a64714d0ee0888e9c11c12ee4acc92babcd6955430be8ef3fb6",
+    "output": "f12085ed03710fa9df912363c8b4963d816b0e791d09cd4cc35253e558be1a4d",
+    "edits": []
+  },
+  "app/chart/podcasts.html": {
+    "input": "449f2d8e92c0066bef7ef99677113c884a44a6911cbe4b943f1346afb2002b59",
+    "output": "e367d76025dcc88fbe0ee209f8c3c693563c2fe062bdd9a307ae9b186cd0867d",
+    "edits": []
+  },
+  "app/chart/podcasts/category.html": {
+    "input": "bc1d4ea27e8eca0e0dd7c573973de87f1fdcb371811d85b9f1e32270be985983",
+    "output": "4c79544368d553ced898b1226a63a2eb1a13151b56080f75c3c266ff1879bd6e",
+    "edits": []
+  },
+  "app/collection.html": {
+    "input": "902f585d2dc7ac4489f79c0f26630802ef97f56842bf9a150022e3af06a4e945",
+    "output": "ea11ec4e7b78ac601ea8a994d64e8d096def7644af4b8573105309705506c115",
+    "edits": []
+  },
+  "app/collection/albums.html": {
+    "input": "889532a8ba0c07113f5f22893f85b311845cb8d34b854af5df4a1f65ea2f3717",
+    "output": "bdca39f75d59d55396b2d9b40d2157538b94b8b02f4fceb751673295b3505bd4",
+    "edits": []
+  },
+  "app/collection/artists.html": {
+    "input": "0abb85238ec9eb8e2f2ee22016113e11f823786435b8845e1d053f6715f1505e",
+    "output": "a61107d220f9e79a09ca9c9289766172a6ac4c3f97055b4c1a4123f55805ad7d",
+    "edits": []
+  },
+  "app/collection/clips.html": {
+    "input": "f75975d0e221d10729d5e2f2c5f0c35008a76954dde02ec3679dfe456dde725a",
+    "output": "ddd945ecd83bd81841db10a31cf308e0006af6dda107d51b7ccfb2d4932d96c6",
+    "edits": []
+  },
+  "app/collection/dislikes.html": {
+    "input": "6e50847981ad95eddfc6313346be8e0b11f755bb2ab95d4215ecfb95a2feadc7",
+    "output": "685cd0a1c140e5675f8be2c274b4d832217c6011bcfd4039c16497ddcf04494c",
+    "edits": []
+  },
+  "app/collection/kids.html": {
+    "input": "bcb2cfabd9eec879666d87af9dfbceab5165b3563d1ce876c16e082f6d44ac9e",
+    "output": "2ac363fe7fea6ce4eb61b7e69438438f670a28de0fb4db9055c154ff04276976",
+    "edits": []
+  },
+  "app/collection/kids/albums.html": {
+    "input": "23deda5c453fd77a2f5a2c63f42c6742d6a315c20e886484261114264182fe22",
+    "output": "4abc3484be237deb7e5f2e8d87d6aac1c297c42436fb9cc556cdd8f0f4e7ee77",
+    "edits": []
+  },
+  "app/collection/kids/playlists.html": {
+    "input": "90c9e9df4aea77aea60ce846ab4a9b3214c8d4f9c9f64cc5c7e665aab34d26ad",
+    "output": "17aa428e19073a756e258f950d60b10fc33ee62a8f6019d0f1e397f180847ec1",
+    "edits": []
+  },
+  "app/collection/kids/tracks.html": {
+    "input": "efe25870619b11f68c96eaad5f6de3200e8539deb97ba8ee005216e78b74e763",
+    "output": "466fbf31749bd689e8154881f4039df4b2bc95a4d7c1f8af1b10d4c07cc32647",
+    "edits": []
+  },
+  "app/collection/non-music.html": {
+    "input": "943bc3791d00848c1210000dee37ea6ab46a0776df3d4e486c8bd3b48129f930",
+    "output": "d6ce91c712aa87bfe1f1162db5a11af526aa386c252beb6c0336db9feb665267",
+    "edits": []
+  },
+  "app/collection/non-music/liked.html": {
+    "input": "723c80a947954e8e516f88a058758502f7cff048231cd6e8d76703e685b5cdce",
+    "output": "1b2dc0f3ef18e296b31189e2d9aa1f04e24f545d84295c68ad43ae9f445572e5",
+    "edits": []
+  },
+  "app/collection/playlists.html": {
+    "input": "df755ec46b59ad4edc49bd693cda15c3e831abb7d3787e1f4e42949d62041b80",
+    "output": "b9ed89898f546be440ad6fd315481419fc1ad27232084efd9eeca1f3f264f582",
+    "edits": []
+  },
+  "app/collection/playlists/created.html": {
+    "input": "31c348e1bc593f12cd61fbea413314c0da1342770956d794bd3b0230df392428",
+    "output": "25f9f6925bc4b9fa1252d6bacf2cf674e6bf1e3e15ffcca2ac587e0faebda154",
+    "edits": []
+  },
+  "app/collection/playlists/liked.html": {
+    "input": "f123bdd6b53abbc5d636324fa907ed0065252fb3ee85570d3cb204ff81aee0e4",
+    "output": "2c6e9b9dbd7dbe8ef228ea7bdf22e3fe546579ed921a7387f8b811a80956cf98",
+    "edits": []
+  },
+  "app/collection/shelf.html": {
+    "input": "98dc56ee5b2580dba9c9452de7f44559e93ba9132e72562430ceced0e872ab33",
+    "output": "1f2996c74c874b81c9b416abfb09845ff76ecf563201db6a024785bcba29b496",
+    "edits": []
+  },
+  "app/collection/shelf/liked.html": {
+    "input": "8e0bf7572a62d91cfbbd20bca2475e6cfacd5b2ad5b6f55048aa12f71f49dc9f",
+    "output": "500074e125d89360607bd6e61a4ed45e0f85b6c87467faf544e70e7ca2aeee20",
+    "edits": []
+  },
+  "app/collection/shelf/new-episodes.html": {
+    "input": "beaf6c519e9586b01dc5255fe235e2e3b44f47a923a558bc4d1a0144521f12a4",
+    "output": "6923a8fad58c4cabeac59c4dce6c9bfe3dcbd67c1cca9ac9526de5620231bfd3",
+    "edits": []
+  },
+  "app/collection/shelf/recently-played.html": {
+    "input": "77005b768dca5d7f13dda84973191f10e66fa5ae73403e2412aa8842afd4e883",
+    "output": "e588bbbb7294811037d7a57747263402ea63861ed00187125c44db990cce77dc",
+    "edits": []
+  },
+  "app/concert.html": {
+    "input": "7d13456bcac50353da1f32582a641e4477504f5a281a69810e52d1429e740963",
+    "output": "4ef623c6c8cc6d62166804fc200a9627257d2cf9e2a7f4ff6909e2a784bc376c",
+    "edits": []
+  },
+  "app/concerts.html": {
+    "input": "54d1084d128edbff6fe0203b24739cc37747d946b0bb2ba6d4606d8577274dc4",
+    "output": "105fcd11e79ab084677c6afcfb127be9210b0f7c03e5edcc08c9232348b637b9",
+    "edits": []
+  },
+  "app/concerts/details.html": {
+    "input": "b99610e116474a76c2d8f67ea3ce146946d74917497395a770da7044df62a32b",
+    "output": "bd5f55e0b18f3e4fdddaf0519c0810a9719f36f555814ce39c8756f520c325db",
+    "edits": []
+  },
+  "app/entities.html": {
+    "input": "24d4c1f0bff9a4d2fa340f4397dbed48cd55eb4f82364f86dda49110f7bd6e98",
+    "output": "c127b10cce3e129137dc53bbf543980c8fc79f8280ee6d2660366104f8615721",
+    "edits": []
+  },
+  "app/genre.html": {
+    "input": "ebce5a8f74ed875abc57ad84d2876ce96ef4f8cfdc1e676459faa18759bb559a",
+    "output": "a28ecaf56897658cf49f83284f5c9824d25379b0e00dbd8e5ace0b492c880a3c",
+    "edits": []
+  },
+  "app/genre/albums.html": {
+    "input": "2b60282d348e8f2e76fe581797f2ccf8e9a2fb78d7013d70fa8766f50381b6be",
+    "output": "3ee6e8007fb52aee7a4d8df7d878737d6cfbf672687761ddc33fb4d8a7a8d0c5",
+    "edits": []
+  },
+  "app/genre/artists.html": {
+    "input": "ea7388d4a2f486269951392939a183b85ed06858fca2fe6191525a61117753dc",
+    "output": "509270bdee682aabecee110e36dd9e6759966bc54f5211062a0e3146c44c5091",
+    "edits": []
+  },
+  "app/genre/playlists.html": {
+    "input": "83daec68e277632dd2ab8dddc1eda87082b9e04be157de7fc4a30b9acaf228c3",
+    "output": "83e3a8876a825f4d31756691d891f1d8d2e5d151a3f837e8bbf93d6dfbf40744",
+    "edits": []
+  },
+  "app/index.html": {
+    "input": "0268e8ad0844ac7bbb22734a140700455cbdb2040f71c98cb3496eca689cf6e6",
+    "output": "12cdc1c9fc81a6e10b76fba16b1990a8026cf38bf4e4b0995cd13215cdb4289c",
+    "edits": []
+  },
+  "app/kids.html": {
+    "input": "7d3028b56eb8915f974f0a35010d3ad08a70670691cbfeaa63296ab320553096",
+    "output": "c367bc3f1dcad9a5d970d13ddf57147a6544b95dae16ef892c5a89b44e452f6b",
+    "edits": []
+  },
+  "app/kids/category.html": {
+    "input": "d426e8fc73fd81a6715aac59938366de08619d8daeb7703bad936a2ca6b601ff",
+    "output": "c6f16fc912e09f081f2e10967c7cac2b4a3545bdbb9d5265a72b53298a97605b",
+    "edits": []
+  },
+  "app/kids/editorial/album.html": {
+    "input": "40ebb3c253a1ef50fa5622f97ab279496f9ee64643b7cfc86cfd5a892a7c1a26",
+    "output": "0f0378e8d66189e5ccc5743a6b1d22ba012e86013a0a78fbf5bbc155ca58328b",
+    "edits": []
+  },
+  "app/kids/editorial/playlist.html": {
+    "input": "9ebe9eba93f254e17550205cda499c1a0294682ca4cecb61b84dc4230617fbb9",
+    "output": "fb1386065eca620ab2c01ebcbaccf562101ce61ece6bbc08d15a401567c25789",
+    "edits": []
+  },
+  "app/label.html": {
+    "input": "0328ba1c1eb3aca3826045bc4d4cd1d7b2def2581d3438b5662818a0016594b2",
+    "output": "3c41a26d15a3a1b92d6dc2f34a681493999655533c0a183e3a99ceb8410dde6e",
+    "edits": []
+  },
+  "app/label/albums.html": {
+    "input": "41752bb88b557642d1e7a7f6509deefe5f446384f66dd16601f2cafb6495b292",
+    "output": "c595774474c08881044912b19caf00ec4114d257b750d53ad1c7412de6b80701",
+    "edits": []
+  },
+  "app/label/artists.html": {
+    "input": "499e8bd3663a93cdbafed60c83a56b0f230aa92fb732436a1b5b8bb16b164584",
+    "output": "efe288fbe62eaa3f37684c3f6f7e3a685cd1cd9e46fd6ad107da773e45aff395",
+    "edits": []
+  },
+  "app/landing.html": {
+    "input": "eeed227eb067014a0ae0a7c95f1aa9070d1064bed30fff6bffa07514098c6b63",
+    "output": "ec1603b41a870fd4d362cd4e74d590d9ea658799a2a34381546d522561462e69",
+    "edits": []
+  },
+  "app/mixes.html": {
+    "input": "e253cdd8487a196f75fcd7e40972191a8760f6796c33faff4f0ee72eb7b0ca6c",
+    "output": "501afd08167296bf5d9b89f0e0f3b2c204142a6ea7245e397aa6e1a9c5213fc3",
+    "edits": []
+  },
+  "app/music-history.html": {
+    "input": "345decf626dc47025423896d822580bec7894833543043a3d841e21198ed4dba",
+    "output": "00a9bdcd722b917b12d5e5c4589c55af899d92950acf5a467469e82bcd427edd",
+    "edits": []
+  },
+  "app/mymusic/downloads/tracks.html": {
+    "input": "b1773b04a7e23e8d86e2d2f4dfc7234d0fe490ca291584a2edf9087e3427f40a",
+    "output": "e5f0df2657f1791f4ff4b63509fedd4dbfab08746f901f079993a0e1bc4831ab",
+    "edits": []
+  },
+  "app/mymusic/favorite_tracks.html": {
+    "input": "2a46c40a5c34f3f5af5c6361ab1b3322c55ca1f31f730a676cd390b05328b0b8",
+    "output": "752152fa8e152b38bbabe3759644d19ea794aa870f0fab10f5df93eb16c74615",
+    "edits": []
+  },
+  "app/non-music.html": {
+    "input": "8f887970273a6a5be4932b31cbc51fa85621a4a9d2dc7366723a1867f991da68",
+    "output": "e8dd1a63d72fbc430ff24cbdb3c265ccb21bebc8a4328ee88846cf03a567f8c2",
+    "edits": []
+  },
+  "app/non-music/category.html": {
+    "input": "46a4a4a9892c6162bc93c45720dae7a1e56a5d6c57f575cbe43dcd109b30c1d1",
+    "output": "ec76a8f72b564fb29acdd4139aba4b7b434f50d75e4cd9046f0fc30622e35fea",
+    "edits": []
+  },
+  "app/non-music/category/albums.html": {
+    "input": "3de300011e8581e7941f820f51df646511d2424e22a0e8121c64fa460d75070a",
+    "output": "2c31f04793fe88fe6560943adc51b7114491efd2fb8d911da8738397a0fc5009",
+    "edits": []
+  },
+  "app/non-music/editorial/album.html": {
+    "input": "af01c513089591be9f4ed66fe3e201fd44c831fe885a5115374ab9ae1f529e55",
+    "output": "58b5e19e07ec27ef605a3459a73489664ce8a967fbafc4df10348b2296cce038",
+    "edits": []
+  },
+  "app/non-music/editorial/playlist.html": {
+    "input": "35aba40e1af916c8a8869c8be95c4cbed7d4ba269ffae8dec1954709c9cbbb5a",
+    "output": "4fcc1ab7a0d1e02225cb4dcd2c191b66938b80a1ec45b1f4f1d06b1e0132fc8d",
+    "edits": []
+  },
+  "app/not-found.html": {
+    "input": "5bb90ea7a0aa7b8b1187a962b3dce6ffd1183b42624a569e87d67efc0279ad20",
+    "output": "19427eab2fcf72295faab5b713daf6bfd05d73ed0f9e516462866c13487e7b22",
+    "edits": []
+  },
+  "app/oauth.html": {
+    "input": "c489b039f430bd18d78d9f9000355e877545170f0e9946f506c3fcf22ca4b7ab",
+    "output": "5822ff3a423738f906fcd2cc36a44c8b0e165eed4fd2b9fe3844847f0e08bba8",
+    "edits": []
+  },
+  "app/playlist.html": {
+    "input": "22b3a9f913c75b7e36e9f8cc928d5556bad975f50f9d718c10f6d7484c74a272",
+    "output": "9adbfc4a6c1ad28013e24689f64bb26959aca06690fefc4db9566721c9711f0e",
+    "edits": []
+  },
+  "app/playlists.html": {
+    "input": "2432ba0880cd884cec0d5266ab52e5d1aea7f6cdd395fe076e57e359845787dd",
+    "output": "06066ab0e3cbf99068d391e761f5f3365dfb5ae9ab9264e5de8b0e49556f9491",
+    "edits": []
+  },
+  "app/post.html": {
+    "input": "25c66d2fb72fb70a4fceb3044b414805dc475a9ba8eaa27058b6c46664ec7cf1",
+    "output": "e3b7376b3db3697a4af0e8abcc86f1bd1be080b08c17c3c98c6604188aad22c4",
+    "edits": []
+  },
+  "app/search.html": {
+    "input": "0f72fe13685614be317cb647a329f454b07ce96753ea0355d7490687a8f33bd9",
+    "output": "c3b81f6e07a9c56cf887240f7afd5d42f52aeccbbf9e7f57e612410a8dd566e1",
+    "edits": []
+  },
+  "app/search/history.html": {
+    "input": "21bf746291b237282cb1f6370169b82c9dd96ee22988cdb94eb3e15f3c90bf7f",
+    "output": "f35d109bcaad8031175637b18156e9d60097795b7f5a67915ef1d33e59ce581d",
+    "edits": []
+  },
+  "app/settings.html": {
+    "input": "e9e8dbba26216b28d0382e0658089114a310f349939592492216079176758084",
+    "output": "0780d09fdcff350438959de501078258854bc97537b30959aeef0b418d1c234e",
+    "edits": []
+  },
+  "app/slides/artist.html": {
+    "input": "975d5a3ad90a26a994a9694d17b0dc648164c56e5ecc6e9532cb9d931d607aa3",
+    "output": "d2b6104c9d8033f2cc3d413bb0a3ede5551b364621df355acb59e95b388dd557",
+    "edits": []
+  },
+  "app/slides/kids.html": {
+    "input": "d97f21a5146aa821129b6c877f972a7660342d6a4f834421e7cef108d5f7a4df",
+    "output": "72f894066d48fa9a22c3ca9b835b4f2b3af321bc26e1e6e4aa1ddb480d1599db",
+    "edits": []
+  },
+  "app/slides/podcast.html": {
+    "input": "e7abe194f18a794f86de031f6532627ac76db078a51736645d7f3a8f0c6737b0",
+    "output": "386c345851268ebd27010d74c387224b387144b2dadbdb3329396a06d56d3684",
+    "edits": []
+  },
+  "app/slides/special.html": {
+    "input": "b6637e78f540d2cc46bd66fcd803375267887b496502b3fec0208ae000594854",
+    "output": "1dfb7c5409097f6d297aa2570cd7ae4ffb05d239c5555d3389d86a3ba8430f21",
+    "edits": []
+  },
+  "app/slides/user.html": {
+    "input": "43e535d42f58d9231a05af7bdb5341a76e9fae2bb8d9c5478a19d5bd70ef773d",
+    "output": "b82c05eb4ef5b81e775d7ddfed8f0bd730a72f8c734ede84aa30e321b3e2c4c8",
+    "edits": []
+  },
+  "app/tag.html": {
+    "input": "72bf0f0de6da66c5f535c1db3d39b49e758a7d018c377a8eb8e92f34023a6e52",
+    "output": "a17b03a0c68e679eebb23b9fdd0ea94cd06b33ccba810fbddca987ba1ad6ce48",
+    "edits": []
+  },
+  "app/unavailable.html": {
+    "input": "af33036ba28a031018eff2786f462b81a309fbb7aa4f79e065122fac2b0115f8",
+    "output": "7b25f8988ee8a04d21d31616438fbb835c78046dc799d703e783267f28412082",
+    "edits": []
+  },
+  "app/users.html": {
+    "input": "bfefd43d7dd82836fa46d1c4aba34a630bde628af3109d236f1a4fce0bdaf470",
+    "output": "71993bea3cf3edfce8575c198f6a36a2776459e8fc1a12613c618fd3f19b1f2b",
+    "edits": []
+  },
+  "app/users/playlists.html": {
+    "input": "0498d33b465aedb151e6423dbd0f0d1fd6a83321dbbdb1539c6f84f3a1d6725e",
+    "output": "c9c213dcffbc4e7c573703e5da7c71fca7aa70f52213edb37ffb365156cd3c8a",
+    "edits": []
+  },
+  "app/video.html": {
+    "input": "b557e77dc3221c01d7eb652f4e2cd6ce6f2379e80af8ce388eed696bc3482332",
+    "output": "71d415bbd4c2c5b7e27d2b3d1dc579e317d9088e00ed6ec339059a8a5a116df3",
+    "edits": []
+  },
+  "app/yaMusic/preload.js": {
+    "input": "62709faf8542ce864b26fe131debc561306712d95d0d89c8f711cdd2b35fba7a",
+    "output": "d5f04b94274cf8d335850fb606e0d7843d5d1d07b3058998108428e8f99b9659",
+    "edits": [
+      {
+        "start": 76,
+        "end": 76,
+        "text": "  rpcStatus: () => electron.ipcRenderer.invoke(\"yaMusic.rpcStatus\"),\n    resetPreferences: () => electron.ipcRenderer.invoke(\"yaMusic.resetPreferences\"),\n"
+      },
+      {
+        "start": 523,
+        "end": 692,
+        "text": "  downloadTrack: (downloadInfo, trackMeta, customDownloadPath, options) =>\n    electron.ipcRenderer.invoke(\"yaMusic.downloadTrack\", downloadInfo, trackMeta, customDownloadPath, options),\n"
+      }
+    ]
+  },
+  "app/yaMusic/preload.js.map": {
+    "input": "f5e7bcd1d18bfab9e269b92def55138cac5a8349ebe0d2452bb48e257ece4b9f",
+    "output": "46cb8e0a0a7cb86d9f8543bde5dd7685b62c9d9400ed00dccfd3842c6269ade3",
+    "edits": []
+  },
+  "app/yaMusic/renderer.css": {
+    "input": "0f7a44c33574184fee0823602c05583f6ce767816d5f57bf1b3f70feca9274f9",
+    "output": "e1009c604b051b3800e2381c5872f2a5ce96578fdb0af668103d1ed24397741f",
+    "edits": [
+      {
+        "start": 84896,
+        "end": 84896,
+        "source": "src/mod-renderer-01.css"
+      }
+    ]
+  },
+  "app/yaMusic/renderer.js": {
+    "input": "f1d80d0089c1cc78701f3a648be93e5f05d82bc3605128a4b13d4be86c746b54",
+    "output": "fa4109ff5c2e05cca5619fef2e07b87b59a26076e3de5989ad01e4fe325687d6",
+    "edits": [
+      {
+        "start": 966176,
+        "end": 966176,
+        "source": "src/mod-renderer-01.js"
+      },
+      {
+        "start": 1050801,
+        "end": 1050819,
+        "source": "src/mod-renderer-02.js"
+      },
+      {
+        "start": 1053271,
+        "end": 1053271,
+        "text": "    const [savedFormat,setWaveFormat]=useWavePreference(\"waveDownloadFormat\",\"mp3\");\n    const waveFormat=waveAudioFormats.includes(savedFormat)?savedFormat:\"mp3\";\n"
+      },
+      {
+        "start": 1055015,
+        "end": 1055095,
+        "text": "        const ae = await window.yaMusic.downloadTrack(ue.value, H[X], y || \"\", { format: waveFormat });\n"
+      },
+      {
+        "start": 1059207,
+        "end": 1059207,
+        "text": "          }),\n          b.jsx(WaveDownloadOptions, {\n            format: waveFormat, setFormat: setWaveFormat,\n            disabled: i,\n"
+      },
+      {
+        "start": 1069369,
+        "end": 1069369,
+        "source": "src/mod-renderer-06.js"
+      },
+      {
+        "start": 1070203,
+        "end": 1070392,
+        "text": "                    (e?rpcMessages[rpc]:rpcMessages.disabled)+(e&&n?\" В своём профиле вы можете не видеть кнопки.\":\"\"),\n"
+      },
+      {
+        "start": 1071624,
+        "end": 1071697,
+        "text": "                  children: \"Показывать кнопку YaMusic другим пользователям\",\n"
+      },
+      {
+        "start": 1113292,
+        "end": 1113373,
+        "text": "  const defaultThemeAccent=\"#fed42b\",\n"
+      },
+      {
+        "start": 1113550,
+        "end": 1113550,
+        "source": "src/mod-renderer-10.js"
+      },
+      {
+        "start": 1113603,
+        "end": 1113637,
+        "text": "      [n, o] = v.useState(defaultThemeAccent),\n"
+      },
+      {
+        "start": 1113730,
+        "end": 1113792,
+        "text": "      [y, g] = v.useState([]);\n"
+      },
+      {
+        "start": 1113854,
+        "end": 1113937,
+        "text": "          const _ = true,\n"
+      },
+      {
+        "start": 1114392,
+        "end": 1114461,
+        "text": "          (t(_ || !1), o(/^#[0-9a-f]{6}$/i.test(E)?E:defaultThemeAccent), l(A), f(T), p(R), g(O || []));\n"
+      },
+      {
+        "start": 1114507,
+        "end": 1114556,
+        "text": "        title: \"Интерфейс и тема\", opened:true,\n"
+      },
+      {
+        "start": 1114640,
+        "end": 1114694,
+        "text": "          className: \"ya-theme-settings flex flex-col gap-4 pt-2 px-3\",\n"
+      },
+      {
+        "start": 1114800,
+        "end": 1114884,
+        "source": "src/mod-renderer-17.js"
+      },
+      {
+        "start": 1114912,
+        "end": 1117840,
+        "text": ""
+      },
+      {
+        "start": 1136238,
+        "end": 1138510,
+        "source": "src/mod-renderer-19.js"
+      },
+      {
+        "start": 1145502,
+        "end": 1145624,
+        "source": "src/mod-renderer-20.js"
+      },
+      {
+        "start": 1145710,
+        "end": 1146143,
+        "text": "      [i, l] = v.useState(!1);\n"
+      },
+      {
+        "start": 1147382,
+        "end": 1147382,
+        "text": "          \"aria-label\": \"Меню YaMusic\",\n"
+      },
+      {
+        "start": 1147902,
+        "end": 1148061,
+        "source": "src/mod-renderer-23.js"
+      },
+      {
+        "start": 1148086,
+        "end": 1148109,
+        "text": "        \n"
+      },
+      {
+        "start": 1148327,
+        "end": 1148327,
+        "text": "            \"data-wave-mod-panel\": \"\",\n"
+      },
+      {
+        "start": 1149576,
+        "end": 1149626,
+        "text": "                        children: \"v1.0\",\n"
+      },
+      {
+        "start": 1149697,
+        "end": 1151473,
+        "source": "src/mod-renderer-27.js"
+      },
+      {
+        "start": 1151728,
+        "end": 1153164,
+        "text": "                  b.jsx(Yq, {}), b.jsx(zV, {}),\n                  b.jsx(YaVisualSettings, {}), b.jsx(WaveGlassSettings, {}), b.jsx(ElementPalette, {}), b.jsx(WaveAudioColors, {}), b.jsx(WallpaperSettings, {}), b.jsx(PlayerWallpaper, {}),\n"
+      },
+      {
+        "start": 1153263,
+        "end": 1153296,
+        "text": "                  \n"
+      },
+      {
+        "start": 1153532,
+        "end": 1155154,
+        "text": ""
+      },
+      {
+        "start": 1155297,
+        "end": 1155534,
+        "text": "                  b.jsx(ResetModButton, {}),\n"
+      },
+      {
+        "start": 1155703,
+        "end": 1155747,
+        "text": "                    children: \"Закрыть\",\n"
+      },
+      {
+        "start": 1162061,
+        "end": 1162061,
+        "source": "src/mod-renderer-33.js"
+      },
+      {
+        "start": 1162085,
+        "end": 1162243,
+        "text": "    const e = true,\n      t = (await window.yaMusic.getStorageValue(\"custom-themes/accent\")) || defaultThemeAccent,\n"
+      },
+      {
+        "start": 1163006,
+        "end": 1163034,
+        "text": "        (c.innerHTML = hZ + neutralTheme(t)),\n"
+      },
+      {
+        "start": 1166909,
+        "end": 1166923,
+        "text": "        L2 && !neutralTheme(fg) &&\n"
+      }
+    ]
+  },
+  "app/yaMusic/renderer.js.map": {
+    "input": "b7c6baf6199edb44b84eee1ed53e9adee213c7838e210f27f9a330dd29d987a2",
+    "output": "06b6953361a6d74f5ae19848dcfff2a985a1814e5e21676e7bfd583ab865522a",
+    "edits": []
+  },
+  "index.js": {
+    "input": "7b297d244b6e9b08204bdef19222768d8d5f20d3ad841463514088b592cf0932",
+    "output": "52fed69daa6591d3e7df2b5e8bd192660c824421ec200a6e99d5d288581d1b45",
+    "edits": [
+      {
+        "start": 118,
+        "end": 118,
+        "source": "src/main-01.js"
+      },
+      {
+        "start": 2741,
+        "end": 2811,
+        "text": "const meta = { PRODUCT_NAME_LOCALIZED: \"YaMusic\" };\n"
+      },
+      {
+        "start": 16132,
+        "end": 16216,
+        "text": "  if (semver$1.valid(storeVersion) && semver$1.gt(currentVersion, storeVersion)) {\n"
+      },
+      {
+        "start": 24701,
+        "end": 24701,
+        "text": "    if (!this.logger) return;\n"
+      },
+      {
+        "start": 613433,
+        "end": 613507,
+        "text": "    /* Standalone build keeps the system URL handler unchanged. */\n"
+      },
+      {
+        "start": 663877,
+        "end": 663877,
+        "source": "src/main-06.js"
+      },
+      {
+        "start": 668542,
+        "end": 668542,
+        "source": "src/main-07.js"
+      },
+      {
+        "start": 675793,
+        "end": 675814,
+        "text": "    if (updater.logger) updater.start();\n"
+      },
+      {
+        "start": 678114,
+        "end": 678114,
+        "source": "src/main-09.js"
+      },
+      {
+        "start": 679521,
+        "end": 679586,
+        "source": "src/main-10.js"
+      },
+      {
+        "start": 679762,
+        "end": 679762,
+        "source": "src/main-11.js"
+      },
+      {
+        "start": 679864,
+        "end": 679937,
+        "text": "    async (_ev, downloadInfo, trackMeta, customDownloadPath = null, options = null) => {\n"
+      },
+      {
+        "start": 680031,
+        "end": 680063,
+        "source": "src/main-13.js"
+      },
+      {
+        "start": 681855,
+        "end": 681855,
+        "source": "src/main-14.js"
+      },
+      {
+        "start": 685016,
+        "end": 685092,
+        "text": "        ffmpegArgs.push(\"-metadata\", JSON.stringify(\"encoded_by=YaMusic\"));\n"
+      },
+      {
+        "start": 688403,
+        "end": 688445,
+        "text": "    let lastActivityChanged=0, lastKey=\"\", busy=false, status=\"waiting\";\n    electron.ipcMain.handle(\"yaMusic.rpcStatus\",()=>client?.user?status:\"offline\");\n"
+      },
+      {
+        "start": 688698,
+        "end": 688744,
+        "text": "        lastKey=\"\"; status=\"waiting\"; console.log(\"[DISCORD RPC] Hooked!\");\n"
+      },
+      {
+        "start": 689281,
+        "end": 689353,
+        "text": "      if(busy)return;\n"
+      },
+      {
+        "start": 689399,
+        "end": 689399,
+        "text": "        busy=true;\n"
+      },
+      {
+        "start": 689454,
+        "end": 689454,
+        "source": "src/main-20.js"
+      },
+      {
+        "start": 689534,
+        "end": 689573,
+        "text": "          status=\"disabled\"; await client.user.clearActivity();\n"
+      },
+      {
+        "start": 689653,
+        "end": 689734,
+        "text": "        if (!playerStateData?.isPlaying) {\n          status=\"waiting\"; await client.user.clearActivity();\n"
+      },
+      {
+        "start": 690428,
+        "end": 690603,
+        "text": ""
+      },
+      {
+        "start": 691036,
+        "end": 691107,
+        "text": "          rpcRequest.buttons.unshift({\n            label: \"YaMusic\",\n"
+      },
+      {
+        "start": 691202,
+        "end": 691290,
+        "source": "src/main-25.js"
+      },
+      {
+        "start": 691311,
+        "end": 691311,
+        "text": "        status=\"error\";\n"
+      },
+      {
+        "start": 691353,
+        "end": 691361,
+        "text": "      } finally {busy=false;}\n"
+      },
+      {
+        "start": 691603,
+        "end": 691649,
+        "text": "            return window.__getPlayerState?.();\n"
+      }
+    ]
+  },
+  "package.json": {
+    "input": "f7e9d19fe92522fbc2494fb5e97af2bb6696c0f9bd9f4cb029d72a159b9fda46",
+    "output": "b2bf49517fc87c8a5eadae826c55fbf87efcd814a7f159267d9274edbbb6a668",
+    "edits": []
+  },
+  "preload.js": {
+    "input": "ff8527ef5a2e9726059b725e9ecd5516bd0fe364e4b4d5f5663c477c54694aad",
+    "output": "0ace06844556b0935bcdb9dfe3eb9b744ff29b648963753561e1e96420193cdc",
+    "edits": [
+      {
+        "start": 5079,
+        "end": 5079,
+        "text": "    rpcStatus: () => electron.ipcRenderer.invoke(\"yaMusic.rpcStatus\"),\n    resetPreferences: () => electron.ipcRenderer.invoke(\"yaMusic.resetPreferences\"),\n"
+      },
+      {
+        "start": 5540,
+        "end": 5713,
+        "text": "    downloadTrack: (downloadInfo, trackMeta, customDownloadPath, options) =>\n      electron.ipcRenderer.invoke(\"yaMusic.downloadTrack\", downloadInfo, trackMeta, customDownloadPath, options),\n"
+      },
+      {
+        "start": 6396,
+        "end": 6396,
+        "source": "src/preload-03.js"
+      }
+    ]
+  }
+}
